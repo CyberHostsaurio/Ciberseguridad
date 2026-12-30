@@ -70,9 +70,9 @@ Para reducir el riesgo (actualmente 8/10) y mejorar la postura de seguridad, se 
 5. **Instalar un IDS** para detectar tráfico anómalo.
 6. **Inventario y clasificación de activos** (función *Identify* del NIST CSF) y calendarizar el mantenimiento de sistemas heredados.
 
-| Notas sobre los puntos más dudosos:
+### Notas sobre los puntos dudosos
 
-| Password policies = Sí: el informe dice "Although a password policy exists...". El control existe aunque sea deficiente; eso ya lo captura el ítem aparte de "password management system" (que es No).
-| Legacy systems = No: hay vigilancia manual, pero el control tal como está definido exige un calendario regular y métodos de intervención claros, y el informe dice que no los hay.
-| Integridad y disponibilidad (SOC) = Sí: el informe afirma explícitamente que TI "has ensured availability and integrated controls to ensure data integrity".
-| El patrón general del ejercicio: todo lo físico y lo que TI instaló/estableció explícitamente es "Sí"; todo lo que el informe dice que falta o no se implementó es "No"
+- **Password policies = Sí:** el informe indica que existe una política, aunque sea deficiente.
+- **Legacy systems = No:** no existe un calendario regular ni métodos claros de intervención.
+- **Integridad y disponibilidad (SOC) = Sí:** el informe confirma ambos controles.
+- **Criterio general:** los controles físicos o implementados se marcan como “Sí”; las ausencias explícitas como “No”.
