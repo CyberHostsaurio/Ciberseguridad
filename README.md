@@ -16,24 +16,30 @@ procedimiento y lecciones aprendidas.
 
 | Curso | Writeup | Temas clave |
 |---|---|---|
-| Certificado Profesional de Ciberseguridad de Google | [Realización de una auditoría de seguridad — Botium Toys](writeups/Certificado%20Profesional%20de%20Ciberseguridad%20de%20Google/) | NIST CSF, evaluación de riesgos, controles y cumplimiento (PCI DSS, GDPR, SOC) |
+| Certificado Profesional de Ciberseguridad de Google | [Realización de una auditoría de seguridad — Botium Toys](writeups/certificado-google-cybersecurity/auditoria-seguridad-botium-toys.md) | NIST CSF, evaluación de riesgos, controles y cumplimiento (PCI DSS, GDPR, SOC) |
 
 ### Laboratorios *(en construcción)*
 
-Prácticas técnicas enfocadas en monitoreo, detección y respuesta:
-soon™.
-
-## 🎯 Enfoque
-
-- **Defensa (Blue Team):** protección de activos, gestión de vulnerabilidades y respuesta a incidentes.
-- **Auditoría y cumplimiento:** evaluación de controles frente a estándares y normativas.
-- **Documentación rigurosa:** cada writeup incluye contexto, decisiones tomadas y justificación de cada hallazgo.
+Prácticas técnicas enfocadas en monitoreo, detección y respuesta.
 
 ## 🗺️ Estructura del repositorio
-Ciberseguridad/ ├── writeups/ │ └── Certificado Profesional de Ciberseguridad de Google/ │ └── realizacion-auditoria-seguridad-botium-toys.md ├── laboratorios/ (en construcción) ├── LICENSE └── README.md
-                              │ └── TryHackMe/ *(en construcción)*
-                              │ └── HackTheBox Academy/ *(en construcción)*
+
+```text
+Ciberseguridad/
+├── writeups/
+│   └── certificado-google-cybersecurity/
+│       └── auditoria-seguridad-botium-toys.md
+├── laboratorios/          (en construcción)
+│   ├── tryhackme/         (en construcción)
+│   └── hackthebox-academy/ (en construcción)
+├── LICENSE
+└── README.md 
+```
 
 ## 📬 Contacto
 
-Si quieres comentar cualquier writeup, corregir algo o colaborar, contacta conmigo vía linkedin: .
+Si quieres comentar cualquier writeup, corregir algo o colaborar, contacta conmigo:
+
+<!-- Pendiente: activar cuando tenga el perfil de LinkedIn listo
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue)](https://www.linkedin.com/in/tu-usuario)
+-->
